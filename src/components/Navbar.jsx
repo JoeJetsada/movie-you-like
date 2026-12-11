@@ -1,6 +1,6 @@
 function Navbar() {
   return (
-    <nav className="mx-auto mt-6 w-[640px] max-w-[calc(100%-2rem)] rounded-lg bg-gradient-to-r from-purple-700 to-indigo-600 px-8 py-7 shadow-md">
+    <nav className="mx-auto mt-6 w-[640px] max-w-[calc(100%-2rem)] rounded-t-lg bg-gradient-to-r from-purple-700 to-indigo-600 px-8 py-7 shadow-md">
       <div className="flex items-center gap-3 text-white">
         <svg
           aria-hidden="true"
